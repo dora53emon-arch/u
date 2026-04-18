@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        body {
+            background-color: #f4f4f9;
+            text-align: center;
+            padding: 50px 20px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #333;
+        }
+
+        /* --- Your Original Heading Style --- */
+        h1 {
+            background-color: white;
+            display: inline-block;
+            padding: 15px 30px;
+            border-radius: 8px;
+            box-shadow: 8px 8px 0px #CC5500;
+            text-shadow: 3px 3px 0px #CC5500;
+            text-transform: uppercase;
+            border: 2px solid #CC5500;
+        }
+
+        /* --- New Content Styling --- */
+        .content-box {
+            max-width: 700px;
+            margin: 40px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+            text-align: left;
+        }
+
+        h2 {
+            color: #CC5500;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+            text-transform: capitalize;
+        }
+
+        .property-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .card {
+            background: #fff8f4;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #CC5500;
+        }
+
+        code {
+            background: #eee;
+            padding: 2px 5px;
+            border-radius: 4px;
+            color: #d85600;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Text Styling Properties</h1>
+
+    <div class="content-box">
+        <p>In this activity, you are mastering the different ways to decorate text using CSS. Styling is generally
+            divided into two categories: <b>Font styles</b> and <b>Text Layout styles</b>.</p>
+
+        <h2>1. Font Properties</h2>
+        <div class="property-grid">
+            <div class="card">
+                <b>font-family:</b> Specifies the typeface (e.g., <code>serif</code>, <code>sans-serif</code>).
+            </div>
+            <div class="card">
+                <b>font-size:</b> Controls how big the text is in <code>px</code>, <code>em</code>, or <code>%</code>.
+            </div>
+            <div class="card">
+                <b>font-weight:</b> Makes text <code>bold</code> or <code>normal</code>.
+            </div>
+            <div class="card">
+                <b>font-style:</b> Used to make text <code>italic</code>.
+            </div>
+        </div>
+
+        <h2>2. Text Layout & Decoration</h2>
+        <div class="property-grid">
+            <div class="card">
+                <b>text-align:</b> Moves text to the <code>left</code>, <code>center</code>, or <code>right</code>.
+            </div>
+            <div class="card">
+                <b>text-decoration:</b> Adds an <code>underline</code>, <code>overline</code>, or
+                <code>line-through</code>.
+            </div>
+            <div class="card">
+                <b>text-transform:</b> Forces <code>uppercase</code>, <code>lowercase</code>, or
+                <code>capitalize</code>.
+            </div>
+            <div class="card">
+                <b>line-height:</b> Adds vertical space between lines for better readability.
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
